@@ -1,1 +1,0 @@
-# KR_FT-240007-Bobylev
